@@ -52,7 +52,7 @@ python main.py
 - Inventory Management
 
 ## Author
-**Mithun Kumar Rajak**
+**Mithun Kumar **
 
 GitHub: https://github.com/mithunopensource
 
